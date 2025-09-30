@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Os Simpsons</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Fonte estilo cartoon -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Os Simpsons</h1>
+    <p class="subtitle">A família mais amada de Springfield!</p>
+  </header>
+
+  <main class="container">
+    <section class="about">
+      <h2>Sobre a Família</h2>
+      <div class="profile">
+        <img src="homer.png" alt="Homer Simpson" class="profile-img">
+        <div class="profile-text">
+          <p><strong>Os Simpsons</strong> são uma família divertida e cheia de histórias malucas. Criados por Matt Groening, conquistaram o mundo com seu humor irreverente e situações do dia a dia.</p>
+          <p class="note">D'oh! 🍩</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hobbies">
+      <h3>Curiosidades</h3>
+      <ul>
+        <li>Homer adora donuts e cerveja Duff.</li>
+        <li>Marge é a voz da razão da família.</li>
+        <li>Bart vive aprontando com suas travessuras.</li>
+        <li>Lisa é super inteligente e toca saxofone.</li>
+        <li>Maggie, mesmo bebê, já tem grandes momentos!</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h3>Assista!</h3>
+      <p>Você pode assistir Os Simpsons em:</p>
+      <p class="links">
+        <a href="https://www.disneyplus.com/pt-br/series/os-simpsons/3ZoBZ52QHb4x" target="_blank">Disney+</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Os Simpsons Fan Page — Feito por fã</p>
+  </footer>
+
+  <script>
+    // coloca o ano atual no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
